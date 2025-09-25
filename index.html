@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manoir des Mystères</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="login-screen" class="screen">
+    <h1>🏰 Manoir des Mystères</h1>
+    <input type="text" id="username" placeholder="Entre ton nom d'utilisateur">
+    <button onclick="login()">Entrer</button>
+  </div>
+
+  <div id="game-screen" class="screen hidden">
+    <header>
+      <h2 id="welcome"></h2>
+      <p>Score : <span id="score">0</span></p>
+    </header>
+
+    <div id="zone-container">
+      <!-- Zone dynamique générée par JS -->
+    </div>
+
+    <footer>
+      <button onclick="resetGame()">🔄 Réinitialiser</button>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
